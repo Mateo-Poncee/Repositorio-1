@@ -1,0 +1,751 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    scroll-behavior: smooth;
+}
+
+/*Carga*/
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #4B5320;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+body {
+    background-color: #4B5320;
+    display: flex;
+    width: 100%;
+    height: auto;
+}
+
+/*nav*/
+header {
+    width: 21%;
+    height: auto;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+nav {
+    height: 200vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 6rem;
+    background-color: #4B5320;
+    box-shadow: 10px 10px 10px #3b4119;
+}
+
+nav a{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: black;
+    transition: all 0.3s ease-in-out;
+}
+
+nav a:hover {
+    transform: scale(1.1);
+    color: #B22222;
+    text-decoration: underline #B22222;
+}
+
+nav img {
+    display: flex;
+}
+
+.tenkiu {
+    position: relative;
+    bottom: 5rem;
+}
+
+.Saludo {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.Cosas {
+    display: grid;
+    gap: 1rem;
+}
+
+.Contacto {
+    text-decoration: none;
+    color: #B22222;
+    font-size: 100%;
+    transition: 1s ease;
+}
+
+.Contacto:hover {
+    color: #B22222;
+    text-decoration: underline #B22222;
+    font-size: 110%;
+}
+
+.Todo {
+    width: 79%;
+    margin-left: 21%;
+    display: grid;
+    display: grid;
+    grid-template-columns: 25% 75%;
+    grid-template-rows: auto auto;
+    grid-template-areas: 
+        "aside aside"
+        "main main"
+        "footer footer";
+}
+
+/*aside*/
+.aside {
+    grid-area: aside;
+}
+
+.Curva {
+    display: flex;
+}
+
+.ContenedorM {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.Marco {
+    width: 20%;
+    display: flex;
+    justify-content: center;
+}
+
+.proyecto {
+    background-color: #3b411957;
+}
+
+.Lenguaje {
+    width: 100%;
+    text-align: center;
+}
+
+.Lgimg {
+    width: 3%;
+}
+
+/*main*/
+.main {
+    grid-area: main;
+}
+
+.Proyectoss {
+    display: flex;
+    gap: 2rem;
+}
+
+/*footer*/
+.footer {
+    grid-area: footer;
+}
+
+footer h4 {
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.aside, .main, .footer {
+    margin: 1rem;
+    width: 98%;
+    display: grid;
+    gap: 6rem;
+}
+
+@media all and (max-width: 576px) {
+    #preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #4B5320;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+    body {
+        display: grid;
+    }
+    
+    header {
+        margin: 0;
+        padding: 0;
+        position: relative;
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        font-size: 20px;    
+    }
+
+    nav {
+        width: 100%;
+        height: 30vh;
+        gap: 1rem;
+        justify-content: space-between;
+    }
+
+    nav a{
+        font-size: 18px;
+    }
+
+    nav img {
+        width: 00000.5%;
+    }
+
+    .Marco {
+        width: 50%;
+    }
+
+    .Todo {
+        text-align: left;
+        width: 79%;
+        margin-left: 1%;
+    }
+
+    .Contacto, .ImageC {
+        font-size: 25px;
+        width: 35%;
+    }
+
+    .Proyectos {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .Proyectoss {
+        width: 100vw;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .proyecto {
+        width: 75%;
+    }
+
+    footer img {
+        width: 60%;
+    }
+}
+
+@media all and (min-width: 577px) and (max-width: 768px) {
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #4B5320;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+    h1 {
+        font-size: 50px;
+    }
+
+    body {
+        display: grid;
+    }
+    
+    header {
+        margin: 0;
+        padding: 0;
+        position: relative;
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        font-size: 20px;    
+    }
+
+    nav {
+        width: 100%;
+        height: 30vh;
+        gap: 1rem;
+        justify-content: space-between;
+    }
+
+    nav a{
+        font-size: 50px;
+    }
+
+    nav img {
+        width: 00000.5%;
+    }
+
+    .Saludo {
+        font-size: 40px;
+    }
+
+    .Marco {
+        width: 50%;
+    }
+
+    .Todo {
+        text-align: left;
+        width: 79%;
+        margin-left: 1%;
+    }
+
+    .Contacto, .ImageC {
+        font-size: 40px;
+        width: 35%;
+    }
+
+    main h1 {
+        font-size: 60px;
+    }
+    
+    .Proyectos {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .Proyectoss {
+        width: 100vw;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .proyecto {
+        width: 75%;
+    }
+
+    footer h1 {
+        font-size: 50px;
+    }
+    
+    footer img {
+        width: 60%;
+    }
+}
+
+@media all and (min-width: 769px) and (max-width: 1024px) {
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #4B5320;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+    h1 {
+        font-size: 50px;
+    }
+
+    body {
+        display: grid;
+    }
+    
+    header {
+        margin: 0;
+        padding: 0;
+        position: relative;
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        font-size: 20px;    
+    }
+
+    nav {
+        width: 100%;
+        height: 30vh;
+        gap: 1rem;
+        justify-content: space-between;
+    }
+
+    nav a{
+        font-size: 50px;
+    }
+
+    nav img {
+        width: 00000.5%;
+    }
+
+    .Saludo {
+        font-size: 40px;
+    }
+
+    .Marco {
+        width: 50%;
+    }
+
+    .Todo {
+        text-align: left;
+        width: 79%;
+        margin-left: 1%;
+    }
+
+    .Contacto, .ImageC {
+        font-size: 40px;
+        width: 35%;
+    }
+
+    main h1 {
+        font-size: 60px;
+    }
+    
+    .Proyectos {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .Proyectoss {
+        width: 100vw;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .proyecto {
+        width: 75%;
+    }
+
+    footer h1 {
+        font-size: 50px;
+    }
+    
+    footer img {
+        width: 60%;
+    }
+}
+
+@media all and (min-width: 1025px) and (min-width: 1366px) {
+    #preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #4B5320;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+    
+    h1 {
+        font-size: 50px;
+    }
+
+    body {
+        display: grid;
+    }
+    
+    header {
+        margin: 0;
+        padding: 0;
+        position: relative;
+        width: 100%;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 1rem;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+        font-size: 20px;    
+    }
+
+    nav {
+        width: 100%;
+        height: 30vh;
+        gap: 1rem;
+        justify-content: space-between;
+    }
+
+    nav a{
+        font-size: 50px;
+    }
+
+    nav img {
+        width: 00000.5%;
+    }
+
+    .Saludo {
+        font-size: 40px;
+    }
+
+    .Marco {
+        width: 50%;
+    }
+
+    .Todo {
+        text-align: left;
+        width: 79%;
+        margin-left: 1%;
+    }
+
+    .Contacto, .ImageC {
+        font-size: 40px;
+        width: 35%;
+    }
+
+    main h1 {
+        font-size: 60px;
+    }
+    
+    .Proyectos {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .Proyectoss {
+        width: 100vw;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+
+    .proyecto {
+        width: 75%;
+    }
+
+    footer h1 {
+        font-size: 50px;
+    }
+    
+    footer img {
+        width: 60%;
+    }
+}
+
+@media all and (min-width: 1367px) and (min-width: 1440px) {
+    #preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #4B5320; /* O el color de fondo que uses */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    transition: opacity 0.8s ease, visibility 0.8s ease;
+}
+
+#preloader.hidden {
+    opacity: 0;
+    visibility: hidden;
+}
+
+body {
+    background-color: #4B5320;
+    display: flex;
+    width: 100%;
+    height: auto;
+}
+
+/*nav*/
+header {
+    width: 21%;
+    height: auto;
+    padding: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+}
+
+nav {
+    height: 200vh;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 6rem;
+    background-color: #4B5320;
+    box-shadow: 10px 10px 10px #3b4119;
+}
+
+nav a{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    font-size: 1.5rem;
+    text-decoration: none;
+    color: black;
+    transition: all 0.3s ease-in-out;
+}
+
+nav a:hover {
+    transform: scale(1.1);
+    color: #B22222;
+    text-decoration: underline #B22222;
+}
+
+nav img {
+    display: flex;
+}
+
+.tenkiu {
+    position: relative;
+    bottom: 5rem;
+}
+
+.Saludo {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.Cosas {
+    display: grid;
+    gap: 1rem;
+}
+
+.Contacto {
+    text-decoration: none;
+    color: #B22222;
+    font-size: 100%;
+    transition: 1s ease;
+}
+
+.Contacto:hover {
+    color: #B22222;
+    text-decoration: underline #B22222;
+    font-size: 110%;
+}
+
+.Todo {
+    width: 79%;
+    margin-left: 21%;
+    display: grid;
+    display: grid;
+    grid-template-columns: 25% 75%;
+    grid-template-rows: auto auto;
+    grid-template-areas: 
+        "aside aside"
+        "main main"
+        "footer footer";
+}
+
+/*aside*/
+.aside {
+    grid-area: aside;
+}
+
+.Curva {
+    display: flex;
+}
+
+.ContenedorM {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.Marco {
+    width: 20%;
+    display: flex;
+    justify-content: center;
+}
+
+.proyecto {
+    background-color: #3b411957;
+}
+
+.Lenguaje {
+    width: 100%;
+    text-align: center;
+}
+
+.Lgimg {
+    width: 3%;
+}
+
+/*main*/
+.main {
+    grid-area: main;
+}
+
+.Proyectoss {
+    display: flex;
+    gap: 2rem;
+}
+
+/*footer*/
+.footer {
+    grid-area: footer;
+}
+
+footer h4 {
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.aside, .main, .footer {
+    margin: 1rem;
+    width: 98%;
+    display: grid;
+    gap: 6rem;
+}
+
+}
